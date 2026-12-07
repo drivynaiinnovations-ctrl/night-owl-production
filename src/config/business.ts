@@ -2,7 +2,7 @@
 export const business = {
   name: 'Night Owls Commercial Services',
   phone: '(240) 539-9609',
-  email: 'happy@callnightowls.com',
+  email: 'workwith@callnightowls.com',
   serviceArea: 'Washington DC, Maryland & Northern Virginia',
   serviceAreaShort: 'DC, MD & VA',
   hours: 'Mon–Fri, 8:00 AM–6:00 PM',

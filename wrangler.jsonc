@@ -29,7 +29,7 @@
       "migrations_dir": "migrations"
     }
   ],
-  // New-request email alerts. NOTIFY_TO must be a verified Email Routing destination (happy@ forwards to this inbox).
+  // New-request email alerts. NOTIFY_TO must be a verified Email Routing destination (workwith@ forwards to this inbox).
   "send_email": [{ "name": "NOTIFY" }],
   "vars": {
     "NOTIFY_TO": "getnightowls@gmail.com",
